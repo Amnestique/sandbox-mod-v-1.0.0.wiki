@@ -1,4 +1,4 @@
-English:
+### English:
 
 Welcome to the Sandbox Mod Installation Guide by Amnestique.
 
@@ -11,7 +11,7 @@ Then go to the "resources" folder, then to "app", then "mods", and put the .rar 
 Then if your game is running, relaunch it, then go to the "mods" section, then find the mod towards the green (top right of the gray block)
 And restart your game, and you're playing!
 
-Français:
+### Français:
 
 Bienvenue sur le Guide d'installation du mod Sandbox par Amnestique.
 
